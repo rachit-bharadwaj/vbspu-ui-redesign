@@ -2,7 +2,7 @@
 import { HiMenuAlt4, HiX } from "react-icons/hi";
 import { useState } from "react";
 import Navlist from "./Navlist";
-import Header from "./header";
+import Header from "./Header";
 
 export default function Navbar() {
   const [mobMenu, setMobMenu] = useState(false);

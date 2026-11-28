@@ -7,7 +7,7 @@ import { Highlights } from "../components/Highlights";
 import { OtherLinks } from "../components/OtherLinks";
 import { Footer } from "../components/Footer";
 import { OL2 } from "../components/OL2";
-import Header from "../components/header";
+import Header from "../components/Header";
 
 export default function Home() {
   return (
