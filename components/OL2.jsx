@@ -3,113 +3,44 @@ import Link from "next/link";
 
 export const OL2 = () => {
   return (
-    <div>
-      <div className="hidden md:inline-flex justify-center w-full my-5">
-        <div className="border max-w-fit p-1 w-full max-h-fit mx-3 flex justify-center items-center hover:text-white hover:bg-blue-700 bg-gray-100 rounded-md">
-          <Link href="http://vbspu.ac.in/online">
-            <a>
-              <p>Online Generation of Provisional/Migration Certificate</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border max-w-fit p-1 w-full max-h-fit mx-3 flex justify-center items-center hover:text-white hover:bg-blue-700 bg-gray-100 rounded-md">
-          <Link href="http://www.vbspu.ac.in/verify-migration-provisional-certificate/">
-            <a>
-              <p>Verify Migration/Provisional Certificate</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border max-w-fit p-1 w-full max-h-fit mx-3 flex justify-center items-center hover:text-white hover:bg-blue-700 bg-gray-100 rounded-md">
-          <Link href="http://heecontent.upsdc.gov.in/Home.aspx">
-            <a>
-              <p>UP Higher Education Digital Library</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border max-w-fit p-1 w-full max-h-fit mx-3 flex justify-center items-center hover:text-white hover:bg-blue-700 bg-gray-100 rounded-md">
-          <Link href="http://www.vbspu.ac.in/new-education-policy-faq/">
-            <a>
-              <p>नई शिक्षा नीति 2020</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border max-w-fit p-1 w-full max-h-fit mx-3 flex justify-center items-center hover:text-white hover:bg-blue-700 bg-gray-100 rounded-md">
-          <Link href="http://tr.vbspuexams.com/">
-            <a>
-              <p>Award Verification</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border max-w-fit p-1 w-full max-h-fit mx-3 flex justify-center items-center hover:text-white hover:bg-blue-700 bg-gray-100 rounded-md">
-          <Link href="http://www.vbspu.ac.in/university-vdo/">
-            <a>
-              <p>University Video</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border max-w-fit p-1 w-full max-h-fit mx-3 flex justify-center items-center hover:text-white hover:bg-blue-700 bg-gray-100 rounded-md">
-          <Link href="http://www.vbspu.ac.in/training-placement/">
-            <a>
-              <p>Training & Placement</p>
-            </a>
-          </Link>
-        </div>
+    <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 my-8">
+      <div className="flex flex-wrap justify-center gap-3">
+        <Link href="http://vbspu.ac.in/online">
+          <a className="bg-white border border-slate-200/90 text-slate-700 text-sm font-medium px-4 py-2.5 rounded-xl shadow-sm hover:bg-blue-900 hover:text-white hover:border-blue-900 transition-all duration-200 text-center">
+            Online Generation of Provisional/Migration Certificate
+          </a>
+        </Link>
+        <Link href="http://www.vbspu.ac.in/verify-migration-provisional-certificate/">
+          <a className="bg-white border border-slate-200/90 text-slate-700 text-sm font-medium px-4 py-2.5 rounded-xl shadow-sm hover:bg-blue-900 hover:text-white hover:border-blue-900 transition-all duration-200 text-center">
+            Verify Migration/Provisional Certificate
+          </a>
+        </Link>
+        <Link href="http://heecontent.upsdc.gov.in/Home.aspx">
+          <a className="bg-white border border-slate-200/90 text-slate-700 text-sm font-medium px-4 py-2.5 rounded-xl shadow-sm hover:bg-blue-900 hover:text-white hover:border-blue-900 transition-all duration-200 text-center">
+            UP Higher Education Digital Library
+          </a>
+        </Link>
+        <Link href="http://www.vbspu.ac.in/new-education-policy-faq/">
+          <a className="bg-white border border-slate-200/90 text-slate-700 text-sm font-medium px-4 py-2.5 rounded-xl shadow-sm hover:bg-blue-900 hover:text-white hover:border-blue-900 transition-all duration-200 text-center">
+            नई शिक्षा नीति 2020
+          </a>
+        </Link>
+        <Link href="http://tr.vbspuexams.com/">
+          <a className="bg-white border border-slate-200/90 text-slate-700 text-sm font-medium px-4 py-2.5 rounded-xl shadow-sm hover:bg-blue-900 hover:text-white hover:border-blue-900 transition-all duration-200 text-center">
+            Award Verification
+          </a>
+        </Link>
+        <Link href="http://www.vbspu.ac.in/university-vdo/">
+          <a className="bg-white border border-slate-200/90 text-slate-700 text-sm font-medium px-4 py-2.5 rounded-xl shadow-sm hover:bg-blue-900 hover:text-white hover:border-blue-900 transition-all duration-200 text-center">
+            University Video
+          </a>
+        </Link>
+        <Link href="http://www.vbspu.ac.in/training-placement/">
+          <a className="bg-white border border-slate-200/90 text-slate-700 text-sm font-medium px-4 py-2.5 rounded-xl shadow-sm hover:bg-blue-900 hover:text-white hover:border-blue-900 transition-all duration-200 text-center">
+            Training & Placement
+          </a>
+        </Link>
       </div>
-
-      {/* For mobile */}
-      <div className="md:hidden">
-        {/* row 1 */}
-        <div className="border p-1 max-h-fit mx-5 my-2 flex justify-center items-center hover:text-white hover:bg-blue-700 bg-gray-100 rounded-md">
-          <Link href="http://vbspu.ac.in/online">
-            <a>
-              <p>Online Generation of Provisional/Migration Certificate</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border p-1 max-h-fit mx-5 my-2 flex justify-center items-center hover:text-white hover:bg-blue-700 bg-gray-100 rounded-md">
-          <Link href="http://www.vbspu.ac.in/verify-migration-provisional-certificate/">
-            <a>
-              <p>Verify Migration/Provisional Certificate</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border p-1 max-h-fit mx-5 my-2 flex justify-center items-center hover:text-white hover:bg-blue-700 bg-gray-100 rounded-md">
-          <Link href="http://heecontent.upsdc.gov.in/Home.aspx">
-            <a>
-              <p>UP Higher Education Digital Library</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border p-1 max-h-fit mx-5 my-2 flex justify-center items-center hover:text-white hover:bg-blue-700 bg-gray-100 rounded-md">
-          <Link href="http://www.vbspu.ac.in/new-education-policy-faq/">
-            <a>
-              <p>नई शिक्षा नीति 2020</p>
-            </a>
-          </Link>
-        </div>
-
-        <div className="border p-1 max-h-fit mx-5 my-2 flex justify-center items-center hover:text-white hover:bg-blue-700 bg-gray-100 rounded-md">
-          <Link href="http://tr.vbspuexams.com/">
-            <a>
-              <p>Award Verification</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border p-1 max-h-fit mx-5 my-2 flex justify-center items-center hover:text-white hover:bg-blue-700 bg-gray-100 rounded-md">
-          <Link href="http://www.vbspu.ac.in/university-vdo/">
-            <a>
-              <p>University Video</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border p-1 max-h-fit mx-5 my-2 flex justify-center items-center hover:text-white hover:bg-blue-700 bg-gray-100 rounded-md">
-          <Link href="http://www.vbspu.ac.in/training-placement/">
-            <a>
-              <p>Training & Placement</p>
-            </a>
-          </Link>
-        </div>
-      </div>
-    </div>
+    </section>
   );
 };

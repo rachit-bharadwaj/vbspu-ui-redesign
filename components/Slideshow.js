@@ -31,27 +31,31 @@ const Slideshow = () => {
 
 
     prevArrow: (
-      <div className="w-7 -mr-7 cursor-pointer">
-      <HiChevronLeft className="text-3xl md:text-4xl lg:text-5xl hover:border rounded-full"/>
+      <div className="ml-3 cursor-pointer">
+        <HiChevronLeft className="text-3xl md:text-4xl text-white bg-slate-900/60 hover:bg-slate-900/90 backdrop-blur-sm p-1.5 rounded-full shadow-lg transition-all" />
       </div>
     ),
 
     nextArrow: (
-      <div className="w-7 -ml-7 lg:-ml-14 cursor-pointer">
-      <HiChevronRight className="text-3xl md:text-4xl lg:text-5xl hover:border rounded-full"/>
+      <div className="mr-3 cursor-pointer">
+        <HiChevronRight className="text-3xl md:text-4xl text-white bg-slate-900/60 hover:bg-slate-900/90 backdrop-blur-sm p-1.5 rounded-full shadow-lg transition-all" />
       </div>
     ),
   };
 
   return (
-      <Zoom {...zoomInProperties}>
-          {images.map((each, index) => (
-              <div key={index} className="flex justify-center w-full h-full">
-                  <img src={each} className="w-5/6 lg:w-3/4 object-cover rounded-lg shadow-xl" />
-              </div>
-          ))}
-      </Zoom>
-  )
+    <Zoom {...zoomInProperties}>
+      {images.map((each, index) => (
+        <div key={index} className="flex justify-center w-full h-56 sm:h-80 md:h-[420px] lg:h-[480px]">
+          <img
+            src={each}
+            alt={`VBSPU Campus ${index + 1}`}
+            className="w-full h-full object-cover"
+          />
+        </div>
+      ))}
+    </Zoom>
+  );
 };
 
 export default Slideshow;

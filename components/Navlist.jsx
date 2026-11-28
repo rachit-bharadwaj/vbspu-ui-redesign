@@ -3,15 +3,17 @@ import React from "react";
 
 const Navlist = ({ navItem, link, active }) => {
   return (
-    <div
-      className={`justify-center px-5 p-2 hover:bg-blue-500 hover:text-white m-2 rounded-xl ${
-        active && 'bg-blue-600 text-white'
-      }`}
-    >
-      <Link href={link}>
-        <a> {navItem}</a>
-      </Link>
-    </div>
+    <Link href={link}>
+      <a
+        className={`block px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200 ${
+          active
+            ? "bg-blue-900 text-white shadow-sm"
+            : "text-slate-700 hover:bg-blue-50 hover:text-blue-900"
+        }`}
+      >
+        {navItem}
+      </a>
+    </Link>
   );
 };
 

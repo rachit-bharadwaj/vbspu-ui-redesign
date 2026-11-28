@@ -11,7 +11,7 @@ import Header from "../components/Header";
 
 export default function Home() {
   return (
-    <div className="">
+    <div className="min-h-screen bg-slate-50 text-slate-800 flex flex-col">
       <Head>
         <title>VBSPU 2.O</title>
         <meta name="description" content="an app for students" />

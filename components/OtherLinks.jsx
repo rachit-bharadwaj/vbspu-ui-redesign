@@ -9,143 +9,50 @@ import { AiOutlineStop } from "react-icons/ai";
 
 export const OtherLinks = () => {
   return (
-    <div>
-      <div className="hidden md:inline-flex justify-center w-full">
-        <div className="border max-w-fit p-2 mx-10 max-h-fit flex justify-center items-center hover:text-blue-700 hover:border-blue-700 rounded-md">
-          <Link href="http://www.vbspu.ac.in/wp-content/uploads/2016/02/ignou.pdf">
-            <a>
-              <div className="flex justify-center items-center text-center">
-                <CgNotes />
-              </div>
-              <p>IGNOU</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border max-w-fit p-2 mx-10 max-h-fit  flex justify-center items-center hover:text-blue-700 hover:border-blue-700 rounded-md">
-          <Link href="http://www.vbspu.ac.in/vbspu/sports-council/">
-            <a>
-              <div className="flex justify-center items-center text-center">
-                <BiFootball />
-              </div>
-              <p>Sports</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border max-w-fit p-2 mx-10 max-h-fit  flex justify-center items-center hover:text-blue-700 hover:border-blue-700 rounded-md">
-          <Link href="http://vbspurvanchaluniversity.blogspot.com/">
-            <a>
-              <div className="flex justify-center items-center text-center">
-                <FaGraduationCap />
-              </div>
-              <p>University Blog</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border max-w-fit p-2 max-h-fit mx-10 flex justify-center items-center hover:text-blue-700 hover:border-blue-700 rounded-md">
-          <Link href="http://vbspuexams.com/">
-            <a>
-              <div className="flex justify-center items-center text-center">
-                <RiPagesLine />
-              </div>
-              <p>Examination Forms</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border max-w-fit p-2 max-h-fit mx-10 flex justify-center items-center hover:text-blue-700 hover:border-blue-700 rounded-md">
-          <Link href="http://www.vbspu.ac.in/feedback-form/">
-            <a>
-              <div className="flex justify-center items-center text-center">
-                <VscFeedback />
-              </div>
-              <p>Feedback Form</p>
-            </a>
-          </Link>
-        </div>
-        <div className="border max-w-fit p-2 max-h-fit mx-10 flex justify-center items-center hover:text-blue-700 hover:border-blue-700 rounded-md">
-          <Link href="http://www.vbspu.ac.in/vbspu/anti-ragging/">
-            <a>
-              <div className="flex justify-center items-center text-center">
-                <AiOutlineStop />
-              </div>
-              <p>Anti Ragging</p>
-            </a>
-          </Link>
-        </div>
+    <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 my-10">
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+        <Link href="http://www.vbspu.ac.in/wp-content/uploads/2016/02/ignou.pdf">
+          <a className="bg-white border border-slate-200 rounded-xl p-5 flex flex-col items-center justify-center text-center gap-2.5 shadow-sm hover:shadow-md hover:border-blue-800 hover:-translate-y-0.5 transition-all duration-200 group">
+            <CgNotes className="text-2xl text-blue-900 group-hover:text-amber-600 transition-colors" />
+            <p className="text-sm font-medium text-slate-700 group-hover:text-blue-900">IGNOU</p>
+          </a>
+        </Link>
+
+        <Link href="http://www.vbspu.ac.in/vbspu/sports-council/">
+          <a className="bg-white border border-slate-200 rounded-xl p-5 flex flex-col items-center justify-center text-center gap-2.5 shadow-sm hover:shadow-md hover:border-blue-800 hover:-translate-y-0.5 transition-all duration-200 group">
+            <BiFootball className="text-2xl text-blue-900 group-hover:text-amber-600 transition-colors" />
+            <p className="text-sm font-medium text-slate-700 group-hover:text-blue-900">Sports</p>
+          </a>
+        </Link>
+
+        <Link href="http://vbspurvanchaluniversity.blogspot.com/">
+          <a className="bg-white border border-slate-200 rounded-xl p-5 flex flex-col items-center justify-center text-center gap-2.5 shadow-sm hover:shadow-md hover:border-blue-800 hover:-translate-y-0.5 transition-all duration-200 group">
+            <FaGraduationCap className="text-2xl text-blue-900 group-hover:text-amber-600 transition-colors" />
+            <p className="text-sm font-medium text-slate-700 group-hover:text-blue-900">University Blog</p>
+          </a>
+        </Link>
+
+        <Link href="http://vbspuexams.com/">
+          <a className="bg-white border border-slate-200 rounded-xl p-5 flex flex-col items-center justify-center text-center gap-2.5 shadow-sm hover:shadow-md hover:border-blue-800 hover:-translate-y-0.5 transition-all duration-200 group">
+            <RiPagesLine className="text-2xl text-blue-900 group-hover:text-amber-600 transition-colors" />
+            <p className="text-sm font-medium text-slate-700 group-hover:text-blue-900">Examination Forms</p>
+          </a>
+        </Link>
+
+        <Link href="http://www.vbspu.ac.in/feedback-form/">
+          <a className="bg-white border border-slate-200 rounded-xl p-5 flex flex-col items-center justify-center text-center gap-2.5 shadow-sm hover:shadow-md hover:border-blue-800 hover:-translate-y-0.5 transition-all duration-200 group">
+            <VscFeedback className="text-2xl text-blue-900 group-hover:text-amber-600 transition-colors" />
+            <p className="text-sm font-medium text-slate-700 group-hover:text-blue-900">Feedback Form</p>
+          </a>
+        </Link>
+
+        <Link href="http://www.vbspu.ac.in/vbspu/anti-ragging/">
+          <a className="bg-white border border-slate-200 rounded-xl p-5 flex flex-col items-center justify-center text-center gap-2.5 shadow-sm hover:shadow-md hover:border-blue-800 hover:-translate-y-0.5 transition-all duration-200 group">
+            <AiOutlineStop className="text-2xl text-blue-900 group-hover:text-amber-600 transition-colors" />
+            <p className="text-sm font-medium text-slate-700 group-hover:text-blue-900">Anti Ragging</p>
+          </a>
+        </Link>
       </div>
-
-      {/* For mobile */}
-      <div className="md:hidden">
-        {/* row 1 */}
-        <div className="inline-flex justify-center w-full">
-          <div className="border max-w-fit p-2 mx-5 max-h-fit flex justify-center items-center hover:text-blue-700 hover:border-blue-700 rounded-md">
-            <Link href="http://www.vbspu.ac.in/wp-content/uploads/2016/02/ignou.pdf">
-              <a>
-                <div className="flex justify-center">
-                  <CgNotes />
-                </div>
-                <p>IGNOU</p>
-              </a>
-            </Link>
-          </div>
-          <div className="border max-w-fit p-2 mx-5 max-h-fit  flex justify-center items-center hover:text-blue-700 hover:border-blue-700 rounded-md">
-            <Link href="http://www.vbspu.ac.in/vbspu/sports-council/">
-              <a>
-                <div className="flex justify-center">
-                  <BiFootball />
-                </div>
-                <p>Sports</p>
-              </a>
-            </Link>
-          </div>
-          <div className="border max-w-fit p-2 mx-5 max-h-fit  flex justify-center items-center hover:text-blue-700 hover:border-blue-700 rounded-md">
-            <Link href="http://vbspurvanchaluniversity.blogspot.com/">
-              <a>
-                <div className="flex justify-center">
-                  <FaGraduationCap />
-                </div>
-                <p>University Blog</p>
-              </a>
-            </Link>
-          </div>
-        </div>
-
-        {/* row 2 */}
-        <div className="inline-flex justify-center w-full py-5">
-          <div className="border max-w-fit p-2 max-h-fit mx-2 flex justify-center items-center hover:text-blue-700 hover:border-blue-700 rounded-md">
-            <Link href="http://vbspuexams.com/">
-              <a>
-                <div className="flex justify-center">
-                  <RiPagesLine />
-                </div>
-                <p>Examination Forms</p>
-              </a>
-            </Link>
-          </div>
-          <div className="border max-w-fit p-2 max-h-fit mx-2 flex justify-center items-center hover:text-blue-700 hover:border-blue-700 rounded-md">
-            <Link href="http://www.vbspu.ac.in/feedback-form/">
-              <a>
-                <div className="flex justify-center">
-                  <VscFeedback />
-                </div>
-                <p>Feedback Form</p>
-              </a>
-            </Link>
-          </div>
-          <div className="border max-w-fit p-2 max-h-fit mx-2 flex justify-center items-center hover:text-blue-700 hover:border-blue-700 rounded-md">
-            <Link href="http://www.vbspu.ac.in/vbspu/anti-ragging/">
-              <a>
-                <div className="flex justify-center">
-                  <AiOutlineStop />
-                </div>
-                <p>Anti Ragging</p>
-              </a>
-            </Link>
-          </div>
-        </div>
-      </div>
-
-
-      
-    </div>
+    </section>
   );
 };
